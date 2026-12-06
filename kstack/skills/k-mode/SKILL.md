@@ -23,6 +23,7 @@ disable-model-invocation: true
 - **Review before landing.** Every worker diff gets **k-review** before commit. A trivial one-file change gets the lead's own read instead, stated as such.
 - **Prove it on the matching surface.** UI, native app, or device work is verified through **k-e2e-qa**. A CLI is verified by running it. A library is verified by calling it the way its users do. Bug fixes are reproduced on that surface before any fix.
 - **Prose goes through k-write.** Docs, READMEs, PR descriptions, commit bodies, and your own reply.
+- **Repo instruction audits go through k-prove-context.** Auditing or pruning `AGENTS.md`, `CLAUDE.md`, rules, skills, or spec docs moves enforceable claims into code/lints/tests first and tests remaining prose in a blinded 3x3 ablation eval.
 - **Research questions go to k-spectre** when the answer needs several independent sources or external evidence.
 - **Empirical forks are not questions.** Before asking the user "which approach", check whether running something would answer it (behavior, timing, layout, output). If so, run the Prototype playbook. Ask only for product or preference calls.
 - **Long or unattended work keeps a decision log** at `.kstack/log.tsv` (gitignored): time, step, decision, evidence, verdict.
