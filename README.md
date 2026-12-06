@@ -33,6 +33,7 @@ K-stack is my personal Claude Code stack, and the next version of what used to b
 | `/kstack:k-setup` | Writes the role→tier routing block into `~/.claude/CLAUDE.md` |
 | `/kstack:k-effort` | Switches the routing level (`lean`, `balanced`, `quality`, `up`, `down`, `burn`), like `/effort` |
 | `/kstack:k-tokens` | Audits local transcripts for token waste and applies a few cache, compaction, subagent-model and effort settings |
+| `/kstack:k-prove-context` | Audits repo docs, rules, and skills, moves enforceable claims into code/lints/tests, and runs a blinded 3x3 ablation eval to delete prose that does not earn its context |
 | `/kstack:k-explore` | Read-only subsystem explanations and git-history archaeology |
 | `/kstack:k-design` | Design before code: data shape, interface, file plan, failure cases |
 | `/kstack:k-agent-time` | Prices options in agent time, not human-hours, before an open-ended improvement or before dismissing an option as too big |
